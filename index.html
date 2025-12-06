@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu Cá Vạn Cân 3D | Three.js</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r136/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/cannon-es@0.19.0/dist/cannon-es.min.js"></script>
+    
+    <script type="module" src="FishManager.js"></script>
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="ui-container">
+        <div id="hud-top">
+            <p>💰 <span id="money-display">0</span> | Tổng Cân: <span id="weight-display">0</span> kg</p>
+        </div>
+        
+        <div id="casting-power-container" class="hidden">
+            <div id="casting-power-fill"></div>
+        </div>
+
+        <div id="tension-container" class="hidden">
+            <div id="tension-fill"></div>
+            <div id="safe-zone"></div>
+            <div id="tension-pointer"></div>
+        </div>
+
+        <div id="status-message">Nhấn và giữ chuột để Quăng Câu...</div>
+        
+        <button id="toggle-camera">Đổi Góc Camera</button>
+        <button id="toggle-music">🎵 Bật/Tắt Nhạc</button>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
